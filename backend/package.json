@@ -1,0 +1,41 @@
+{
+  "name": "herbverse-api",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "start": "tsx src/server.ts",
+    "typecheck": "tsc --noEmit",
+    "db:seed": "tsx seed/seed.ts",
+    "db:seed:dev": "tsx seed/seed-dev.ts",
+    "db:validate-seed": "tsx seed/validate.ts",
+    "db:migrate": "migrate-mongo up --file migrate-mongo.config.cjs",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "argon2": "^0.44.0",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.1.0",
+    "helmet": "^8.1.0",
+    "jose": "^6.1.0",
+    "migrate-mongo": "^12.1.3",
+    "mongoose": "^8.19.1",
+    "pino": "^9.14.0",
+    "zod": "4.6.6"
+  },
+  "devDependencies": {
+    "@types/cookie-parser": "^1.4.9",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.3",
+    "@types/node": "^22.19.0",
+    "@types/supertest": "^7.2.1",
+    "mongodb-memory-server": "^11.4.0",
+    "supertest": "^7.3.2",
+    "tsx": "^4.20.6",
+    "typescript": "^5.7.3",
+    "vitest": "4.1.12"
+  }
+}
