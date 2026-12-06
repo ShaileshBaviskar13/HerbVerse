@@ -1,0 +1,10 @@
+{
+  "description": "Immerse yourself in a captivating gaming experience that combines exploration and education about medicinal plants, unlocking nature's secrets through interactive quests.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
