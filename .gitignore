@@ -1,11 +1,9 @@
 node_modules/
+backend.zip
 dist/
 build/
 .cache/
 .env*
-!.env.example
-!**/.env.example
-.pgdata/
 .vite/
 vite.config.*.timestamp-*
 *.tsbuildinfo
